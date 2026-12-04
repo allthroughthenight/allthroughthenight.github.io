@@ -13,6 +13,7 @@ title: "What I Learned This Year - 2026"
 - https://iminafleeting.com/?v=en-US (and this comment https://news.ycombinator.com/item?id=50019063)
 - https://www.linkedin.com/posts/ali-hamie_im-an-engineer-at-meta-and-i-never-felt-share-7517317918666211328-7C8N/
 - https://iminafleeting.com/
+- https://ai-killchain.airwars.org/
 
 # Introduction
 
