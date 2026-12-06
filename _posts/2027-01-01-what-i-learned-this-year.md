@@ -14,6 +14,7 @@ title: "What I Learned This Year - 2026"
 - https://www.linkedin.com/posts/ali-hamie_im-an-engineer-at-meta-and-i-never-felt-share-7517317918666211328-7C8N/
 - https://iminafleeting.com/
 - https://ai-killchain.airwars.org/
+- https://owlsintowels.org/
 
 # Introduction
 
