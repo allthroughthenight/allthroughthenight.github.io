@@ -18,6 +18,7 @@ title: "What I Learned This Year - 2026"
 - https://pet-the-cat.pages.dev/
 - https://ride-the-horse.pages.dev/
 - https://pet-the-horse.pages.dev/
+- https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
 
 # Introduction
 
