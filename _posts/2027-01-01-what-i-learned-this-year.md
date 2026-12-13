@@ -15,6 +15,9 @@ title: "What I Learned This Year - 2026"
 - https://iminafleeting.com/
 - https://ai-killchain.airwars.org/
 - https://owlsintowels.org/
+- https://pet-the-cat.pages.dev/
+- https://ride-the-horse.pages.dev/
+- https://pet-the-horse.pages.dev/
 
 # Introduction
 
